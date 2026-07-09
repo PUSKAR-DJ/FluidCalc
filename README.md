@@ -51,4 +51,4 @@ FluidCalc is a premium, highly aesthetic React Native calculator designed with f
    * Scan the terminal's QR code using the **Expo Go** app on your physical phone.
 
 ### Compiling Standalone APK
-To compile a free, shareable Android installer (`.apk`), please refer to the [Publishing Guide](../publishing_guide.md) located at the root of the workspace.
+To compile a free, shareable Android installer (`.apk`), please refer to the [Publishing Guide](./publishing_guide.md) located at the root of the workspace.
