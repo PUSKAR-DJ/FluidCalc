@@ -1,3 +1,7 @@
+![FluidCalc — Mobile Calculator](./assets/fluidcalc_banner.jpg)
+
+
+
 # FluidCalc 📱
 
 FluidCalc is a premium, highly aesthetic React Native calculator designed with fluid animations, custom dynamic gradient themes, a sliding calculation history panel, and a comprehensive scientific mode with bracket support.
